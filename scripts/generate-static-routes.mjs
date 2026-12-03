@@ -151,6 +151,14 @@ const routes = [
     priority: "0.85",
   },
   {
+    path: "/blog/how-to-choose-digital-marketing-agency-vijayawada",
+    title: "Best Digital Marketing Agency in Vijayawada: 2027 Guide",
+    description: "Looking for the best digital marketing agency in Vijayawada? Compare SEO, Google Ads, social media services, costs and expert hiring tips for 2027.",
+    keywords: "Best digital marketing agency in Vijayawada, digital marketing agency in Vijayawada, SEO services Vijayawada, Google Ads Vijayawada, social media marketing Vijayawada, Ayron Digital Solutions",
+    changefreq: "weekly",
+    priority: "0.85",
+  },
+  {
     path: "/blog/best-ecommerce-design-in-vijayawada",
     title: "Best eCommerce Website Design in Vijayawada: Launch Your Online Store",
     description: "Launch an eCommerce store that helps Vijayawada retail brands increase online sales. Get custom, mobile-friendly, secure eCommerce designs with Ayron.",

@@ -5,6 +5,7 @@ import blogBestAgency from "@/assets/blog/ayron-digital-solutions.webp";
 import blogBenefitsHiring from "@/assets/blog/digital-marketing-agency.png";
 import blogBestAgencyVijayawada from "@/assets/blog/best-digital-marketing-agency-vijayawada.png";
 import blogBestEcommerceDesign from "@/assets/blog/best-ecommerce-design-in-vijayawada.jpg";
+import blogHowToChooseAgency2027 from "@/assets/blog/how-to-choose-digital-marketing-agency-vijayawada.jpg";
 
 export interface Blog {
     slug: string;
@@ -18,6 +19,16 @@ export interface Blog {
 }
 
 export const allBlogs: Blog[] = [
+    {
+        slug: "how-to-choose-digital-marketing-agency-vijayawada",
+        category: "Digital Marketing",
+        title: "How to Choose the Best Digital Marketing Agency in Vijayawada in 2027",
+        excerpt: "Looking for the best digital marketing agency in Vijayawada? Compare SEO, Google Ads, social media services, costs and expert hiring tips for 2027.",
+        date: "December 2026",
+        author: "Team Ayron",
+        readTime: "10 min read",
+        image: blogHowToChooseAgency2027,
+    },
     {
         slug: "best-ecommerce-design-in-vijayawada",
         category: "Ecommerce",
