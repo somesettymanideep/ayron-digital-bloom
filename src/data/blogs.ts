@@ -6,6 +6,7 @@ import blogBenefitsHiring from "@/assets/blog/digital-marketing-agency.png";
 import blogBestAgencyVijayawada from "@/assets/blog/best-digital-marketing-agency-vijayawada.png";
 import blogBestEcommerceDesign from "@/assets/blog/best-ecommerce-design-in-vijayawada.jpg";
 import blogHowToChooseAgency2027 from "@/assets/blog/how-to-choose-digital-marketing-agency-vijayawada.jpg";
+import blogLeadGenerationGuide from "@/assets/blog/digital-marketing-agency-vijayawada-lead-generation-guide.jpg";
 
 export interface Blog {
     slug: string;
@@ -19,6 +20,16 @@ export interface Blog {
 }
 
 export const allBlogs: Blog[] = [
+    {
+        slug: "digital-marketing-agency-vijayawada-lead-generation-guide",
+        category: "Digital Marketing",
+        title: "Looking for the Best Digital Marketing Agency in Vijayawada? Focus on Leads, Not Just Likes",
+        excerpt: "Choosing a digital marketing agency in Vijayawada? Learn how to evaluate lead quality, SEO, advertising costs and campaign performance before investing.",
+        date: "December 2026",
+        author: "Team Ayron",
+        readTime: "10 min read",
+        image: blogLeadGenerationGuide,
+    },
     {
         slug: "how-to-choose-digital-marketing-agency-vijayawada",
         category: "Digital Marketing",

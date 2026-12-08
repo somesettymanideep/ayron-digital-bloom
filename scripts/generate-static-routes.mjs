@@ -151,6 +151,14 @@ const routes = [
     priority: "0.85",
   },
   {
+    path: "/blog/digital-marketing-agency-vijayawada-lead-generation-guide",
+    title: "Choosing a Digital Marketing Agency in Vijayawada",
+    description: "Choosing a digital marketing agency in Vijayawada? Learn how to evaluate lead quality, SEO, advertising costs and campaign performance before investing.",
+    keywords: "Best digital marketing agency in Vijayawada, Digital marketing strategy for lead generation in Vijayawada, Digital marketing services in Vijayawada, AI digital marketing agency in Vijayawada, SEO services in Vijayawada",
+    changefreq: "weekly",
+    priority: "0.85",
+  },
+  {
     path: "/blog/how-to-choose-digital-marketing-agency-vijayawada",
     title: "Best Digital Marketing Agency in Vijayawada: 2027 Guide",
     description: "Looking for the best digital marketing agency in Vijayawada? Compare SEO, Google Ads, social media services, costs and expert hiring tips for 2027.",

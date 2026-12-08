@@ -16,6 +16,7 @@ import blogBenefitsHiring from "@/assets/blog/digital-marketing-agency.png";
 import blogBestAgencyVijayawada from "@/assets/blog/best-digital-marketing-agency-vijayawada.png";
 import blogBestEcommerceDesign from "@/assets/blog/best-ecommerce-design-in-vijayawada.jpg";
 import blogHowToChooseAgency2027 from "@/assets/blog/how-to-choose-digital-marketing-agency-vijayawada.jpg";
+import blogLeadGenerationGuide from "@/assets/blog/digital-marketing-agency-vijayawada-lead-generation-guide.jpg";
 
 // ==========================================
 // 0. Best Digital Marketing Agency Blog Detail Page
@@ -3046,10 +3047,679 @@ const HowToChooseDigitalMarketingAgency2027Detail = () => {
 };
 
 // ==========================================
+// 4d. Digital Marketing Agency Vijayawada Lead Generation Guide Detail Page
+// ==========================================
+const LeadGenerationAgencyVijayawadaDetail = () => {
+  const { scrollYProgress } = useScroll();
+  const [openFaq, setOpenFaq] = useState<number | null>(0);
+
+  const toggleFaq = (index: number) => {
+    setOpenFaq(openFaq === index ? null : index);
+  };
+
+  const businessObjectives = [
+    { category: "Hospitals and clinics", objective: "Appointment enquiries and patient awareness" },
+    { category: "Retail showrooms", objective: "Customer calls and store visits" },
+    { category: "Educational institutions", objective: "Admission enquiries" },
+    { category: "Real estate businesses", objective: "Qualified property enquiries" },
+    { category: "E-commerce brands", objective: "Product sales and repeat purchases" },
+    { category: "Local service businesses", objective: "Calls and service bookings" },
+    { category: "Manufacturers and suppliers", objective: "Dealer enquiries and business leads" }
+  ];
+
+  const performanceMetrics = [
+    { metric: "CTR", measures: "Percentage of impressions resulting in clicks" },
+    { metric: "CPC", measures: "Average advertising cost per click" },
+    { metric: "CPL", measures: "Average cost of generating a lead" },
+    { metric: "Qualified lead rate", measures: "Percentage of leads matching your customer criteria" },
+    { metric: "Conversion rate", measures: "Percentage completing a defined action" },
+    { metric: "Customer acquisition cost", measures: "Average cost of acquiring a customer" },
+    { metric: "ROAS", measures: "Revenue attributed to advertising relative to ad spend" }
+  ];
+
+  const ninetyDayPlan = [
+    {
+      phase: "Days 1–30: Audit and Foundation",
+      points: [
+        "Review the existing website, Google Business Profile, social media accounts, competitors and customer acquisition process.",
+        "Establish conversion tracking, define marketing objectives and identify priority services."
+      ]
+    },
+    {
+      phase: "Days 31–60: Campaign Execution",
+      points: [
+        "Publish targeted content, improve website service pages, implement SEO activities and launch suitable advertising campaigns.",
+        "Monitor initial performance and identify potential conversion issues."
+      ]
+    },
+    {
+      phase: "Days 61–90: Optimization",
+      points: [
+        "Evaluate lead quality, campaign costs, website performance and customer feedback.",
+        "Adjust audience targeting, creatives, budgets and landing pages based on the available results."
+      ]
+    }
+  ];
+
+  const faqs = [
+    {
+      q: "1. Why am I receiving social media engagement but very few business enquiries?",
+      a: "Your content may be reaching an audience that is interested in entertainment or information but is not ready to purchase. Reviewing audience targeting, messaging, calls-to-action and the enquiry process can help identify conversion gaps."
+    },
+    {
+      q: "2. How can I determine whether digital marketing leads are relevant to my business?",
+      a: "Define your ideal customer criteria, including location, service requirements, budget and purchase intent. Record enquiry outcomes and evaluate qualified lead rates rather than measuring campaign success only through the total number of leads."
+    },
+    {
+      q: "3. Should advertising expenditure be measured separately from agency service charges?",
+      a: "Yes. Advertising expenditure, agency management fees, creative production and other costs should be clearly identified. This helps businesses understand their overall marketing investment and evaluate customer acquisition costs accurately."
+    },
+    {
+      q: "4. What should happen if an advertisement generates leads but no customers?",
+      a: "Review lead quality, response times, sales follow-up, service pricing and the customer experience. A campaign may successfully generate enquiries while other stages of the sales process require improvement."
+    },
+    {
+      q: "5. How can businesses track enquiries received through Google Business Profile?",
+      a: "Businesses can review available Business Profile performance metrics, including call clicks and website clicks. They can also maintain customer enquiry records and use tagged website links to better understand where potential customers discovered the business."
+    },
+    {
+      q: "6. Should a business retain ownership of its advertising and analytics accounts?",
+      a: "Yes. Businesses should generally retain ownership or appropriate administrative control of their digital assets, including advertising accounts, analytics, domains and Google Business Profile. Agencies can receive the access required to manage campaigns."
+    },
+    {
+      q: "7. How can I evaluate a digital marketing agency before increasing my monthly budget?",
+      a: "Review the agency's campaign strategy, reporting quality, conversion tracking, qualified lead outcomes and recommendations for improvement. Additional spending should be based on business objectives and performance evidence rather than impressions alone."
+    }
+  ];
+
+  return (
+    <main className="pt-16 bg-background relative overflow-hidden text-foreground">
+      <SEO
+        title="Choosing a Digital Marketing Agency in Vijayawada"
+        description="Choosing a digital marketing agency in Vijayawada? Learn how to evaluate lead quality, SEO, advertising costs and campaign performance before investing."
+        keywords="Best digital marketing agency in Vijayawada, Digital marketing strategy for lead generation in Vijayawada, Digital marketing services in Vijayawada, AI digital marketing agency in Vijayawada, SEO services in Vijayawada"
+        canonical="/blog/digital-marketing-agency-vijayawada-lead-generation-guide"
+      />
+
+      <motion.div
+        className="fixed top-0 left-0 right-0 h-1.5 bg-primary z-50 origin-left"
+        style={{ scaleX: scrollYProgress }}
+      />
+
+      {/* Header Banner */}
+      <section className="relative pt-20 pb-12 px-6 md:px-12 bg-background grid-bg noise-overlay border-b border-primary/10 overflow-hidden">
+        <div className="absolute top-0 left-0 w-96 h-96 bg-primary/[0.05] rounded-full blur-[120px] pointer-events-none" />
+        <div className="relative z-10 max-w-4xl mx-auto">
+          <div className="flex items-center gap-2 text-xs font-body text-muted-foreground mb-6">
+            <Link to="/" className="hover:text-primary transition-colors">Home</Link>
+            <ChevronRight className="w-3 h-3 text-muted-foreground/30" />
+            <Link to="/blog" className="hover:text-primary transition-colors">Blog</Link>
+            <ChevronRight className="w-3 h-3 text-muted-foreground/30" />
+            <span className="text-foreground/90 font-medium truncate max-w-[200px] sm:max-w-none">Focus on Leads, Not Just Likes</span>
+          </div>
+
+          <span className="inline-flex items-center gap-1.5 bg-primary/10 text-primary font-body text-xs font-semibold px-3 py-1 uppercase tracking-wider mb-4 rounded-sm border border-primary/20">
+            <Tag className="w-3 h-3 text-primary" /> Digital Marketing
+          </span>
+
+          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl text-foreground leading-[1.1] mb-6 font-semibold tracking-wide">
+            Looking for the Best Digital Marketing Agency in Vijayawada? <br className="hidden sm:inline" />
+            <span className="font-serif-accent italic text-primary">Focus on Leads, Not Just Likes</span>
+          </h1>
+
+          <div className="flex flex-wrap items-center gap-6 text-sm font-body text-muted-foreground border-t border-primary/10 pt-6">
+            <div className="flex items-center gap-2">
+              <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-primary-foreground text-xs font-display shadow-md font-semibold">A</div>
+              <div>
+                <p className="text-xs text-muted-foreground/50 leading-none">Written by</p>
+                <p className="text-sm font-semibold text-foreground/90 mt-0.5">Team Ayron</p>
+              </div>
+            </div>
+            <div className="h-8 w-px bg-primary/10 hidden sm:block" />
+            <div className="flex items-center gap-2">
+              <Calendar className="w-4 h-4 text-primary" />
+              <span className="text-muted-foreground/80 font-light">December 2026</span>
+            </div>
+            <div className="h-8 w-px bg-primary/10 hidden sm:block" />
+            <div className="flex items-center gap-2">
+              <Clock className="w-4 h-4 text-primary" />
+              <span className="text-muted-foreground/80 font-light">10 min read</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Main Image Section */}
+      <section className="px-6 md:px-12 py-10 max-w-5xl mx-auto bg-background relative z-10">
+        <motion.div
+          className="relative overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] border border-primary/20 bg-muted/10 p-2 rounded-sm"
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+        >
+          <img
+            src={blogLeadGenerationGuide}
+            alt="Looking for the Best Digital Marketing Agency in Vijayawada? Focus on Leads, Not Just Likes"
+            className="w-full h-[300px] sm:h-[450px] md:h-[550px] object-cover rounded-sm hover:scale-[1.01] transition-transform duration-700"
+          />
+        </motion.div>
+      </section>
+
+      {/* Article Content */}
+      <section className="px-6 md:px-12 py-12 max-w-4xl mx-auto relative z-10">
+        <div className="prose prose-lg prose-invert max-w-none font-body font-light text-muted-foreground leading-relaxed space-y-8">
+          <p>
+            Your business is active on social media. You are publishing reels, running advertisements and investing in digital marketing. Your posts receive views and engagement, but customer enquiries are still inconsistent.
+          </p>
+
+          <p className="text-xl text-foreground font-medium italic border-l-4 border-primary pl-5 py-2 bg-primary/5 rounded-r-sm">
+            Does this sound familiar?
+          </p>
+
+          <p>
+            Many businesses invest in digital marketing without understanding which activities are actually contributing to customer acquisition and revenue.
+          </p>
+
+          <p>
+            A successful digital marketing strategy should go beyond attractive creatives and social media engagement. It should help your business reach relevant audiences, generate qualified enquiries and create opportunities for sustainable growth.
+          </p>
+
+          <p>
+            If you are searching for the <Link to="/" className="text-primary hover:underline italic font-medium">best digital marketing agency in Vijayawada</Link>, understanding how an agency plans, executes and measures campaigns can help you make a more informed decision.
+          </p>
+
+          <p>
+            At <Link to="/" className="text-primary hover:underline font-semibold">Ayron Digital Solutions</Link>, we bring together digital strategy, creative content, SEO, website design and performance marketing to address different business growth requirements.
+          </p>
+
+          {/* Section 1 */}
+          <h2 className="font-display text-3xl text-foreground mt-12 mb-6">
+            1. Start With Your Business Goals, Not Your Marketing Channels
+          </h2>
+          <p>
+            Every business has a different customer acquisition process.
+          </p>
+          <p>
+            A healthcare business may want appointment enquiries, while a furniture showroom may need more store visits. An educational institution may focus on admissions, while an e-commerce brand may prioritize online purchases.
+          </p>
+          <p>
+            Starting with the right business objective helps determine which digital marketing activities should receive priority.
+          </p>
+
+          <div className="bg-secondary/20 border border-primary/15 rounded-sm overflow-hidden">
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse text-sm sm:text-base">
+                <thead>
+                  <tr className="border-b border-primary/10 text-foreground bg-primary/10">
+                    <th className="py-3.5 px-6 font-display font-semibold">Business category</th>
+                    <th className="py-3.5 px-6 font-display font-semibold">Marketing objective</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-primary/10">
+                  {businessObjectives.map((row, idx) => (
+                    <tr key={idx} className="hover:bg-primary/5 transition-colors">
+                      <td className="py-3.5 px-6 font-medium text-foreground/90">{row.category}</td>
+                      <td className="py-3.5 px-6 text-muted-foreground">{row.objective}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <p>
+            Before investing in digital marketing services in Vijayawada, identify what a successful campaign should achieve for your specific business.
+          </p>
+
+          {/* Section 2 */}
+          <h2 className="font-display text-3xl text-foreground mt-12 mb-6">
+            2. Understand Why Your Business Is Getting Views but Not Enquiries
+          </h2>
+          <p>
+            High social media reach does not automatically translate into sales.
+          </p>
+          <p>
+            Your content may be reaching people who enjoy watching videos but have little intention of purchasing your products or services.
+          </p>
+          <p>Some common reasons for low enquiry generation include:</p>
+
+          <ul className="space-y-3 list-none pl-0">
+            {[
+              "Targeting audiences outside your relevant customer segment",
+              "Missing or unclear calls-to-action",
+              "Landing pages that do not explain the service properly",
+              "Slow website loading and poor mobile experiences",
+              "Inconsistent follow-up with potential customers",
+              "Advertising without proper conversion tracking"
+            ].map((item, i) => (
+              <li key={i} className="flex gap-3 items-start bg-secondary/20 p-3.5 rounded-sm border border-primary/10">
+                <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+
+          <p>
+            An effective marketing strategy connects audience targeting, creative messaging, website experience and customer follow-up.
+          </p>
+          <p>
+            Instead of measuring success only through likes and views, evaluate whether marketing activities are generating meaningful business opportunities.
+          </p>
+
+          {/* Section 3 */}
+          <h2 className="font-display text-3xl text-foreground mt-12 mb-6">
+            3. Build Local Visibility Through SEO and Google Business Profile
+          </h2>
+          <p>
+            When customers actively need a product or service, they often begin their search on Google.
+          </p>
+          <p>
+            Searches such as "near me," service-related keywords and location-specific queries indicate that customers may already be exploring purchasing options.
+          </p>
+          <p>
+            Local search engine optimization helps businesses improve their visibility for relevant searches.
+          </p>
+          <p>A comprehensive local SEO strategy may include:</p>
+
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 list-none pl-0">
+            {[
+              "Google Business Profile optimization",
+              "Location-specific website content",
+              "Service page optimization",
+              "Technical SEO improvements",
+              "Internal linking",
+              "Relevant business citations",
+              "Genuine customer review management",
+              "Google Search Console monitoring"
+            ].map((item, i) => (
+              <li key={i} className="flex items-start gap-2.5 bg-secondary/20 p-3.5 rounded-sm border border-primary/10 text-sm sm:text-base">
+                <Check className="w-4 h-4 text-primary shrink-0 mt-1" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+
+          <p>
+            For businesses operating around Benz Circle, MG Road, Patamata, Auto Nagar, Labbipet and other parts of Vijayawada, location-relevant content can help search engines better understand the services offered.
+          </p>
+          <p>
+            Explore how{" "}
+            <Link to="/services" className="text-primary hover:underline font-medium">
+              Ayron's digital marketing solutions in Vijayawada
+            </Link>{" "}
+            support businesses seeking stronger local visibility.
+          </p>
+
+          {/* Section 4 */}
+          <h2 className="font-display text-3xl text-foreground mt-12 mb-6">
+            4. Create a Website That Converts Visitors Into Customers
+          </h2>
+          <p>
+            A professional website is more than an online business brochure.
+          </p>
+          <p>
+            It should help potential customers understand your offerings, evaluate your credibility and take the next step.
+          </p>
+          <p>
+            Even if SEO and advertisements bring relevant visitors to your website, weak design or unclear messaging can result in missed business opportunities.
+          </p>
+          <p>An effective business website should include:</p>
+
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 list-none pl-0">
+            {[
+              "Mobile-friendly layouts",
+              "Clear service descriptions",
+              "Fast-loading pages",
+              "Visible contact and enquiry buttons",
+              "Relevant customer testimonials",
+              "Dedicated service landing pages",
+              "Simple enquiry forms",
+              "Conversion tracking"
+            ].map((item, i) => (
+              <li key={i} className="flex items-start gap-2.5 bg-secondary/20 p-3.5 rounded-sm border border-primary/10 text-sm sm:text-base">
+                <Check className="w-4 h-4 text-primary shrink-0 mt-1" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+
+          <p>
+            Businesses investing in website designing in Vijayawada should consider customer experience and lead generation alongside visual appearance.
+          </p>
+          <p>
+            For e-commerce businesses planning an online store, read our guide on{" "}
+            <Link to="/blog/shopify-vs-wordpress" className="text-primary hover:underline font-medium">
+              Shopify vs WordPress
+            </Link>{" "}
+            to understand which platform may suit different requirements.
+          </p>
+
+          {/* Section 5 */}
+          <h2 className="font-display text-3xl text-foreground mt-12 mb-6">
+            5. Use Performance Marketing to Attract Relevant Customers
+          </h2>
+          <p>
+            Paid advertising can help businesses reach potential customers beyond their existing social media followers.
+          </p>
+          <p>
+            However, increasing the advertising budget without identifying the right audience and campaign objective may lead to inefficient spending.
+          </p>
+          <p>
+            Performance marketing involves monitoring campaign outcomes and making informed adjustments based on available data.
+          </p>
+          <p>Important metrics include:</p>
+
+          <div className="bg-secondary/20 border border-primary/15 rounded-sm overflow-hidden">
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse text-sm sm:text-base">
+                <thead>
+                  <tr className="border-b border-primary/10 text-foreground bg-primary/10">
+                    <th className="py-3.5 px-6 font-display font-semibold">Metric</th>
+                    <th className="py-3.5 px-6 font-display font-semibold">What it measures</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-primary/10">
+                  {performanceMetrics.map((row, idx) => (
+                    <tr key={idx} className="hover:bg-primary/5 transition-colors">
+                      <td className="py-3.5 px-6 font-medium text-foreground/90">{row.metric}</td>
+                      <td className="py-3.5 px-6 text-muted-foreground">{row.measures}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div className="bg-primary/5 border-l-4 border-primary p-6 rounded-r-md space-y-3">
+            <p className="m-0">
+              For example, a hypothetical campaign generating 50 enquiries at an advertising cost of ₹10,000 has a cost per lead of ₹200.
+            </p>
+            <p className="m-0">
+              However, if only five enquiries match the business's customer requirements, the cost per qualified lead is ₹2,000.
+            </p>
+            <p className="text-foreground font-medium m-0">
+              This is why lead quality matters as much as lead quantity.
+            </p>
+          </div>
+
+          <p>
+            The objective should be to attract customers who have a genuine interest in your products or services.
+          </p>
+
+          {/* Section 6 */}
+          <h2 className="font-display text-3xl text-foreground mt-12 mb-6">
+            6. Combine AI-Powered Marketing With Human Creativity
+          </h2>
+          <p>
+            Artificial intelligence is changing how businesses approach content production, audience research, marketing analysis and campaign optimization.
+          </p>
+          <p>An AI digital marketing agency can use suitable tools to support activities such as:</p>
+
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 list-none pl-0">
+            {[
+              "Content research and planning",
+              "Creative concept development",
+              "Keyword analysis",
+              "Campaign performance analysis",
+              "Audience segmentation",
+              "Marketing automation",
+              "Reporting and workflow efficiency"
+            ].map((item, i) => (
+              <li key={i} className="flex items-start gap-2.5 bg-secondary/20 p-3.5 rounded-sm border border-primary/10 text-sm sm:text-base">
+                <Check className="w-4 h-4 text-primary shrink-0 mt-1" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+
+          <p>
+            However, AI tools alone cannot replace an understanding of customer behaviour, brand identity and business objectives.
+          </p>
+          <p>
+            Human oversight remains essential for evaluating creative quality, verifying information and ensuring that campaigns communicate the right message.
+          </p>
+          <p>
+            At Ayron Digital Solutions, our approach combines technology, creative execution and marketing strategy to support business-specific objectives.
+          </p>
+          <p>
+            The focus should be on using technology to improve marketing decisions rather than producing unnecessary amounts of automated content.
+          </p>
+
+          {/* Section 7 */}
+          <h2 className="font-display text-3xl text-foreground mt-12 mb-6">
+            7. Make Sure Every Marketing Activity Has a Clear Measurement Plan
+          </h2>
+          <p>
+            Before starting a campaign, businesses should establish how results will be measured.
+          </p>
+          <p>A monthly marketing report should help answer questions such as:</p>
+
+          <ul className="space-y-3 list-none pl-0">
+            {[
+              "Which campaigns generated enquiries?",
+              "Which search queries brought relevant visitors?",
+              "How much did each qualified lead cost?",
+              "Which creatives performed better?",
+              "How many customers contacted the business?",
+              "Which marketing activities should be improved?"
+            ].map((question, i) => (
+              <li key={i} className="flex gap-3 items-start bg-secondary/20 p-3.5 rounded-sm border border-primary/10">
+                <BarChart3 className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                <span>{question}</span>
+              </li>
+            ))}
+          </ul>
+
+          <p>
+            Tools such as{" "}
+            <a
+              href="https://search.google.com/search-console/about"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary hover:underline font-medium inline-flex items-center gap-1"
+            >
+              Google Search Console <ExternalLink className="w-3.5 h-3.5" />
+            </a>{" "}
+            can help measure organic search visibility and website clicks.
+          </p>
+          <p>
+            Advertising dashboards, website analytics and customer enquiry records can provide additional insights into campaign performance.
+          </p>
+          <p>
+            By combining these data sources, businesses can identify opportunities to improve marketing efficiency over time.
+          </p>
+
+          {/* Section 8 - 90-Day Plan */}
+          <h2 className="font-display text-3xl text-foreground mt-12 mb-6">
+            What Should a 90-Day Digital Marketing Plan Look Like?
+          </h2>
+          <p>
+            Businesses starting digital marketing for the first time can benefit from a structured implementation plan.
+          </p>
+
+          <div className="space-y-6">
+            {ninetyDayPlan.map((stage, i) => (
+              <div key={i} className="border-l-2 border-primary pl-6 py-1 space-y-2.5 bg-secondary/15 pr-5 py-4 rounded-r-sm">
+                <h3 className="font-display text-2xl text-foreground m-0">{stage.phase}</h3>
+                {stage.points.map((pt, idx) => (
+                  <p key={idx} className="text-sm sm:text-base m-0">{pt}</p>
+                ))}
+              </div>
+            ))}
+          </div>
+
+          <p>
+            The exact timeline depends on business requirements, competition, campaign budgets and existing digital infrastructure. Results should be assessed against agreed objectives rather than guaranteed within a fixed period.
+          </p>
+
+          {/* Section 9 */}
+          <h2 className="font-display text-3xl text-foreground mt-12 mb-6">
+            Why Work With Ayron Digital Solutions in Vijayawada?
+          </h2>
+          <p>
+            Ayron Digital Solutions offers integrated digital marketing services designed to support businesses at different stages of growth.
+          </p>
+          <p>Our service capabilities include:</p>
+
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 list-none pl-0">
+            {[
+              "Digital marketing strategy",
+              "Search engine optimization",
+              "Website design",
+              "Performance marketing",
+              "Social media content creation",
+              "Brand identity",
+              "Influencer marketing",
+              "Email marketing",
+              "Product photography and video production",
+              "E-commerce and quick-commerce solutions"
+            ].map((capability, i) => (
+              <li key={i} className="flex items-center gap-2.5 bg-secondary/20 p-3.5 rounded-sm border border-primary/10 text-sm sm:text-base">
+                <CheckCircle2 className="w-4 h-4 text-primary shrink-0" />
+                <span>{capability}</span>
+              </li>
+            ))}
+          </ul>
+
+          <p>
+            Instead of treating every channel independently, an integrated approach can help align customer communication, brand presentation and campaign objectives.
+          </p>
+          <p>
+            Learn more about{" "}
+            <Link to="/about" className="text-primary hover:underline font-medium">
+              Ayron Digital Solutions and our approach to digital growth
+            </Link>.
+          </p>
+          <p>
+            You can also explore our existing article on{" "}
+            <Link to="/blog/best-digital-marketing-agency-vijayawada-ayron-wins" className="text-primary hover:underline font-medium">
+              why businesses choose Ayron as their digital marketing partner
+            </Link>{" "}
+            to understand our service capabilities.
+          </p>
+
+          {/* FAQ Section */}
+          <div className="mt-20 pt-12 border-t border-primary/10">
+            <h2 className="font-display text-4xl text-foreground mb-8">Frequently Asked Questions</h2>
+            <div className="space-y-4">
+              {faqs.map((faq, i) => (
+                <div key={i} className="border border-primary/10 bg-secondary/20 overflow-hidden">
+                  <button
+                    className="w-full text-left px-6 py-5 flex items-center justify-between group hover:bg-primary/5 transition-colors"
+                    onClick={() => toggleFaq(i)}
+                  >
+                    <span className="font-display text-lg text-foreground group-hover:text-primary transition-colors pr-4">{faq.q}</span>
+                    <ChevronDown className={`w-5 h-5 text-primary shrink-0 transition-transform duration-300 ${openFaq === i ? 'rotate-180' : ''}`} />
+                  </button>
+                  <motion.div
+                    initial={false}
+                    animate={{ height: openFaq === i ? "auto" : 0, opacity: openFaq === i ? 1 : 0 }}
+                    transition={{ duration: 0.3 }}
+                    className="overflow-hidden"
+                  >
+                    <div className="px-6 pb-6 text-muted-foreground font-light leading-relaxed">
+                      {faq.a}
+                    </div>
+                  </motion.div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Closing & Contact Details */}
+          <div className="mt-16 bg-primary/5 border border-primary/20 p-6 sm:p-8 rounded-sm space-y-4">
+            <h2 className="font-display text-3xl text-foreground mt-0 mb-4">
+              Ready to Turn Digital Visibility Into Business Opportunities?
+            </h2>
+            <p>
+              Finding the best digital marketing agency in Vijayawada is not just about selecting a company that creates attractive posters or runs advertisements.
+            </p>
+            <p>
+              It is about finding a marketing partner that understands your business objectives, develops relevant strategies and measures meaningful outcomes.
+            </p>
+            <p>
+              Whether you need SEO, a professional website, social media marketing or performance-driven advertising, Ayron Digital Solutions can help you develop a strategy aligned with your requirements.
+            </p>
+            <p className="text-foreground font-semibold">
+              Stop investing in marketing without a clear direction. Let's build a strategy focused on your business growth.
+            </p>
+            <p>
+              <Link to="/contact" className="text-primary hover:underline font-semibold">
+                Book a free strategy consultation with Ayron Digital Solutions.
+              </Link>
+            </p>
+
+            <div className="border-t border-primary/15 pt-5 space-y-2 text-sm sm:text-base">
+              <h3 className="font-display text-xl text-primary m-0">Ayron Digital Solutions</h3>
+              <p className="m-0">Kongara Sai Building, Sai Nagar, Kala Nagar, Acharya Ranga Nagar, Vijayawada – 520010.</p>
+              <p className="m-0">
+                <strong className="text-foreground">Call:</strong>{" "}
+                <a href="tel:+919550860545" className="text-primary hover:underline">+91 95508 60545</a>
+                {" / "}
+                <a href="tel:+917386909994" className="text-primary hover:underline">+91 73869 09994</a>
+              </p>
+              <p className="m-0">
+                <strong className="text-foreground">Email:</strong>{" "}
+                <a href="mailto:info@ayrondigitalsolutions.com" className="text-primary hover:underline">
+                  info@ayrondigitalsolutions.com
+                </a>
+              </p>
+              <p className="m-0">
+                <strong className="text-foreground">Website:</strong>{" "}
+                <a href="https://ayrondigitalsolutions.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                  https://ayrondigitalsolutions.com/
+                </a>
+              </p>
+            </div>
+          </div>
+
+          {/* Back button */}
+          <div className="pt-12 border-t border-primary/10 flex justify-between items-center">
+            <Link
+              to="/blog"
+              className="inline-flex items-center gap-2 text-primary font-body font-semibold hover:underline"
+            >
+              <ArrowLeft className="w-4 h-4 shrink-0" /> Back to Blog
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-20 px-6 md:px-12 bg-primary mt-20 relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-1/2 h-full opacity-10">
+          <Building className="w-full h-full rotate-12" />
+        </div>
+        <div className="max-w-4xl mx-auto text-center relative z-10">
+          <h2 className="font-display text-4xl md:text-5xl text-primary-foreground mb-6">Partner with Vijayawada's Leading Agency</h2>
+          <p className="text-primary-foreground/80 font-body text-lg mb-10 max-w-2xl mx-auto">
+            Let's build your digital growth engine together. Contact us for a free strategy session.
+          </p>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <Link to="/contact" className="bg-background text-primary font-display text-xl px-10 py-4 hover:bg-muted transition-all shadow-xl">
+              Get Started Now
+            </Link>
+            <a href="tel:+919550860545" className="flex items-center gap-2 text-primary-foreground hover:scale-105 transition-transform px-6 py-4">
+              <Phone className="w-5 h-5" /> +91 95508 60545
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </main>
+  );
+};
+
+// ==========================================
 // 5. Main Router / Container Component
 // ==========================================
 const BlogDetail = () => {
   const { slug } = useParams<{ slug: string }>();
+
+  if (slug === "digital-marketing-agency-vijayawada-lead-generation-guide") {
+    return <LeadGenerationAgencyVijayawadaDetail />;
+  }
 
   if (slug === "how-to-choose-digital-marketing-agency-vijayawada") {
     return <HowToChooseDigitalMarketingAgency2027Detail />;
