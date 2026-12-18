@@ -151,6 +151,14 @@ const routes = [
     priority: "0.85",
   },
   {
+    path: "/blog/digital-marketing-growth-strategy-vijayawada",
+    title: "Digital Marketing in Vijayawada: 90-Day Business Growth Guide",
+    description: "Discover how SEO, social media, website design, paid ads and AI marketing can help Vijayawada businesses improve visibility and generate qualified leads.",
+    keywords: "Digital marketing in Vijayawada, Digital marketing agency in Vijayawada, SEO services Vijayawada, website designing Vijayawada, social media marketing Vijayawada, AI digital marketing agency Vijayawada, Ayron Digital Solutions",
+    changefreq: "weekly",
+    priority: "0.85",
+  },
+  {
     path: "/blog/digital-marketing-agency-vijayawada-lead-generation-guide",
     title: "Choosing a Digital Marketing Agency in Vijayawada",
     description: "Choosing a digital marketing agency in Vijayawada? Learn how to evaluate lead quality, SEO, advertising costs and campaign performance before investing.",

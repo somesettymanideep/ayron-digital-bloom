@@ -7,6 +7,7 @@ import blogBestAgencyVijayawada from "@/assets/blog/best-digital-marketing-agenc
 import blogBestEcommerceDesign from "@/assets/blog/best-ecommerce-design-in-vijayawada.jpg";
 import blogHowToChooseAgency2027 from "@/assets/blog/how-to-choose-digital-marketing-agency-vijayawada.jpg";
 import blogLeadGenerationGuide from "@/assets/blog/digital-marketing-agency-vijayawada-lead-generation-guide.jpg";
+import blogGrowthStrategyVijayawada from "@/assets/blog/digital-marketing-growth-strategy-vijayawada.jpg";
 
 export interface Blog {
     slug: string;
@@ -20,6 +21,16 @@ export interface Blog {
 }
 
 export const allBlogs: Blog[] = [
+    {
+        slug: "digital-marketing-growth-strategy-vijayawada",
+        category: "Digital Marketing",
+        title: "Digital Marketing in Vijayawada: A Complete Growth Strategy for Local Businesses",
+        excerpt: "Discover how SEO, social media, website design, paid ads and AI marketing can help Vijayawada businesses improve visibility and generate qualified leads.",
+        date: "December 2026",
+        author: "Team Ayron",
+        readTime: "12 min read",
+        image: blogGrowthStrategyVijayawada,
+    },
     {
         slug: "digital-marketing-agency-vijayawada-lead-generation-guide",
         category: "Digital Marketing",
