@@ -1,25 +1,26 @@
 import { MapPin, Phone, Mail } from "lucide-react";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import adsLogo from "@/assets/ads-white-logo-footer.png";
 import footerCharacter from "@/assets/women-character.png";
 
 const footerLinks = {
   Services: [
-    { label: "Digital Marketing", href: "/#/services/digital-marketing" },
-    { label: "Website Design", href: "/#/services/website-design" },
-    { label: "Brand Identity", href: "/#/services/brand-identity" },
-    { label: "Email Marketing", href: "/#/services/email-marketing" },
-    { label: "Influencer Marketing", href: "/#/services/influencer-marketing" },
-    { label: "SEO Optimization", href: "/#/services/seo-optimization" },
-    { label: "Podcast Production", href: "/#/services/podcast-production" },
-    { label: "Performance Marketing", href: "/#/services/performance-marketing" },
-    { label: "Q-Commerce", href: "/#/services/qcommerce" },
+    { label: "Digital Marketing", href: "/services/digital-marketing" },
+    { label: "Website Design", href: "/services/website-design" },
+    { label: "Brand Identity", href: "/services/brand-identity" },
+    { label: "Email Marketing", href: "/services/email-marketing" },
+    { label: "Influencer Marketing", href: "/services/influencer-marketing" },
+    { label: "SEO Optimization", href: "/services/seo-optimization" },
+    { label: "Podcast Production", href: "/services/podcast-production" },
+    { label: "Performance Marketing", href: "/services/performance-marketing" },
+    { label: "Q-Commerce", href: "/services/qcommerce" },
   ],
   "Quick Links": [
-    { label: "About Us", href: "/#/about" },
-    { label: "Our Work", href: "/#/services" },
-    { label: "Blog", href: "/#/blog" },
-    { label: "Contact", href: "/#/contact" },
+    { label: "About Us", href: "/about" },
+    { label: "Our Work", href: "/services" },
+    { label: "Blog", href: "/blog" },
+    { label: "Contact", href: "/contact" },
   ],
 };
 
@@ -60,9 +61,9 @@ const Footer = () => (
             <ul className="space-y-2">
               {links.map((link) => (
                 <li key={link.label}>
-                  <a href={link.href} className="font-body text-sm text-muted-foreground hover:text-primary transition-colors">
+                  <Link to={link.href} className="font-body text-sm text-muted-foreground hover:text-primary transition-colors">
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
